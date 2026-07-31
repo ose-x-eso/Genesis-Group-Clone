@@ -37,8 +37,7 @@ a {
 
 /* Navigation */
 .site-nav {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: 1000;
   display: grid;
   grid-template-columns: minmax(120px, 1fr) auto minmax(120px, 1fr);
@@ -83,13 +82,13 @@ a {
   white-space: nowrap;
 }
 
-.con > a,
-.ob > a {
+.con>a,
+.ob>a {
   transition: color 0.18s ease;
 }
 
-.con > a:hover,
-.ob:hover > a {
+.con>a:hover,
+.ob:hover>a {
   color: #414040;
 }
 
@@ -101,7 +100,7 @@ a {
   cursor: pointer;
 }
 
-.ob > img {
+.ob>img {
   width: 13px;
   height: 13px;
   margin-top: 2px;
@@ -193,22 +192,27 @@ a {
 }
 
 @keyframes heroSlide {
+
   0%,
   18% {
     transform: translateX(0);
   }
+
   22%,
   38% {
     transform: translateX(-20%);
   }
+
   42%,
   58% {
     transform: translateX(-40%);
   }
+
   62%,
   78% {
     transform: translateX(-60%);
   }
+
   82%,
   100% {
     transform: translateX(-80%);
@@ -538,7 +542,7 @@ a {
   filter: brightness(0.52);
 }
 
-.img2 > div {
+.img2>div {
   position: absolute;
   inset: 0;
   display: flex;
@@ -555,7 +559,7 @@ a {
   line-height: 1.35;
 }
 
-.img2 p + p {
+.img2 p+p {
   margin-top: 18px;
   font-size: clamp(14px, 1.3vw, 18px);
   font-weight: 500;
@@ -603,30 +607,37 @@ a {
 }
 
 @keyframes hotelSlide {
+
   0%,
   14% {
     transform: translateX(0);
   }
+
   17%,
   30% {
     transform: translateX(-16.6667%);
   }
+
   33%,
   46% {
     transform: translateX(-33.3334%);
   }
+
   49%,
   62% {
     transform: translateX(-50.0001%);
   }
+
   65%,
   78% {
     transform: translateX(-66.6668%);
   }
+
   81%,
   94% {
     transform: translateX(-83.3335%);
   }
+
   100% {
     transform: translateX(0);
   }
@@ -713,20 +724,16 @@ a {
   overflow: hidden;
   padding: 18px 0 120px;
   background: #ffffff;
-  mask-image: linear-gradient(
-    to right,
-    transparent,
-    black 8%,
-    black 92%,
-    transparent
-  );
-  -webkit-mask-image: linear-gradient(
-    to right,
-    transparent,
-    black 8%,
-    black 92%,
-    transparent
-  );
+  mask-image: linear-gradient(to right,
+      transparent,
+      black 8%,
+      black 92%,
+      transparent);
+  -webkit-mask-image: linear-gradient(to right,
+      transparent,
+      black 8%,
+      black 92%,
+      transparent);
 }
 
 .sec9slides {
@@ -754,6 +761,7 @@ a {
   from {
     transform: translateX(0);
   }
+
   to {
     transform: translateX(-50%);
   }
@@ -772,7 +780,7 @@ footer {
   align-items: start;
 }
 
-.footer-brand > img {
+.footer-brand>img {
   width: 155px;
 }
 
@@ -1103,7 +1111,7 @@ footer p {
     height: 235px;
   }
 
-  .img2 > div {
+  .img2>div {
     padding: 22px 26px;
   }
 
@@ -1143,6 +1151,7 @@ footer p {
 }
 
 @media (max-width: 390px) {
+
   .brand,
   .brand img {
     width: 74px;
